@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 48 20% 98%;
+    --foreground: 142 35% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 142 35% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 142 35% 15%;
+
+    --primary: 142 52% 35%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 142 48% 45%;
+    --primary-dark: 142 56% 25%;
+
+    --secondary: 30 45% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 48 15% 90%;
+    --muted-foreground: 142 15% 45%;
+
+    --accent: 25 85% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 48 20% 88%;
+    --input: 48 20% 88%;
+    --ring: 142 52% 35%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(142 52% 35%), hsl(142 48% 45%));
+    --gradient-hero: linear-gradient(180deg, hsl(142 52% 35% / 0.05), hsl(48 20% 98%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(48 20% 97%));
+    
+    --shadow-soft: 0 4px 20px -4px hsl(142 52% 35% / 0.15);
+    --shadow-medium: 0 10px 40px -10px hsl(142 52% 35% / 0.25);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 142 25% 8%;
+    --foreground: 48 20% 95%;
+
+    --card: 142 20% 12%;
+    --card-foreground: 48 20% 95%;
+
+    --popover: 142 20% 12%;
+    --popover-foreground: 48 20% 95%;
+
+    --primary: 142 48% 45%;
+    --primary-foreground: 142 35% 15%;
+
+    --secondary: 30 40% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 142 15% 20%;
+    --muted-foreground: 48 15% 65%;
+
+    --accent: 25 75% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 142 15% 20%;
+    --input: 142 15% 20%;
+    --ring: 142 48% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

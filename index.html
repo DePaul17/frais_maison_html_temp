@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FraisMaison - Légumes et Fruits Frais 100% Locaux et Bio</title>
+    <meta name="description" content="FraisMaison propose des légumes et fruits frais cultivés avec passion. Agriculture locale, produits bio sans pesticides, livrés directement de nos champs.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="logo-text">FraisMaison</span>
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link active">Accueil</a>
+                    <a href="#products" class="nav-link">Produits</a>
+                    <a href="#about" class="nav-link">Notre Histoire</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="panier.html" class="cart-link">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-badge" id="cartCount" style="display: none;">0</span>
+                    </a>
+                    <a href="connexion.html" class="btn btn-primary">Connexion</a>
+                </div>
+
+                <button class="menu-toggle" id="menuToggle">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="nav-mobile" id="navMobile">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="#products" class="nav-link">Produits</a>
+                <a href="#about" class="nav-link">Notre Histoire</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="panier.html" class="nav-link">Panier</a>
+                <a href="connexion.html" class="nav-link">Connexion</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Des Légumes et Fruits
+                    <span class="hero-title-accent">100% Frais</span>
+                </h1>
+                <p class="hero-description">
+                    Cultivés avec passion dans nos champs, livrés directement à votre table.
+                    Découvrez la fraîcheur authentique de produits locaux.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-large">Découvrir nos Produits</a>
+                    <a href="#about" class="btn btn-outline btn-large">Notre Histoire</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Produits</h2>
+                <p class="section-description">
+                    Découvrez notre sélection de produits frais, cultivés avec soin et récoltés
+                    au meilleur moment pour garantir qualité et saveur.
+                </p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/vegetables.jpg" alt="Légumes Frais" onerror="this.src='public/placeholder.svg'">
+                        <span class="product-badge">Bio</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Légumes Frais</h3>
+                        <p class="product-description">
+                            Une large sélection de légumes de saison : tomates juteuses, salades croquantes, 
+                            carottes sucrées, poivrons colorés et bien plus encore. Tous cultivés sans pesticides.
+                        </p>
+                        <a href="produits-legumes.html" class="btn btn-primary">Voir les Légumes</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/fruits.jpg" alt="Fruits de Saison" onerror="this.src='public/placeholder.svg'">
+                        <span class="product-badge">Local</span>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Fruits de Saison</h3>
+                        <p class="product-description">
+                            Des fruits gorgés de saveur : pommes croquantes, oranges juteuses, fraises parfumées, 
+                            raisins sucrés. Cueillis à maturité pour une fraîcheur optimale.
+                        </p>
+                        <a href="produits-fruits.html" class="btn btn-primary">Voir les Fruits</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Notre Histoire</h2>
+                    <p class="about-text">
+                        Depuis plus de 20 ans, nous cultivons nos terres avec passion et respect de
+                        la nature. Notre ferme familiale s'étend sur plusieurs hectares où poussent
+                        légumes et fruits de saison dans le plus pur respect de l'environnement.
+                    </p>
+                    <p class="about-text">
+                        Nous croyons fermement que les meilleurs produits viennent d'une agriculture
+                        raisonnée et locale. C'est pourquoi nous nous engageons chaque jour à vous
+                        offrir le meilleur de nos récoltes.
+                    </p>
+
+                    <div class="values-list">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="value-title">100% Naturel</h3>
+                                <p class="value-description">Culture respectueuse de l'environnement sans pesticides ni produits chimiques.</p>
+                            </div>
+                        </div>
+
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="value-title">Cultivé avec Passion</h3>
+                                <p class="value-description">Chaque produit est cultivé avec amour et dévouement par notre équipe.</p>
+                            </div>
+                        </div>
+
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="value-title">Producteur Local</h3>
+                                <p class="value-description">Nous soutenons l'agriculture locale et les circuits courts.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image-wrapper">
+                    <img src="assets/farm-field.jpg" alt="Nos champs" class="about-image" onerror="this.src='public/placeholder.svg'">
+                    <div class="about-badge">
+                        <div class="about-badge-number">20+</div>
+                        <div class="about-badge-text">Années d'expérience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactez-Nous</h2>
+                <p class="section-description">
+                    Une question ? Besoin d'informations ? N'hésitez pas à nous contacter,
+                    nous serons ravis de vous répondre.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="tel:+33123456789" class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="contact-title">Téléphone</h3>
+                    <p class="contact-text">+33 1 23 45 67 89</p>
+                </a>
+
+                <a href="mailto:contact@fraismaison.fr" class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="contact-title">Email</h3>
+                    <p class="contact-text">contact@fraismaison.fr</p>
+                </a>
+
+                <a href="#" class="contact-card">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="contact-title">Adresse</h3>
+                    <p class="contact-text">123 Route des Champs, 75000 Paris</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                        <span class="footer-logo-text">FraisMaison</span>
+                    </div>
+                    <p class="footer-text">
+                        Des légumes et fruits frais, cultivés avec passion depuis plus de 20 ans.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="#products">Produits</a></li>
+                        <li><a href="#about">Notre Histoire</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Horaires</h3>
+                    <div class="footer-hours">
+                        <p>Lundi - Vendredi: 8h - 19h</p>
+                        <p>Samedi: 8h - 18h</p>
+                        <p>Dimanche: 9h - 13h</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> FraisMaison. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
